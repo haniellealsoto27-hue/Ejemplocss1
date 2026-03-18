@@ -1,0 +1,23 @@
+body
+{
+    background-color: rgb(222, 199, 243);
+}
+label
+{
+    background-color: rgb(161, 126, 10);
+    color: rgb(145, 40, 236);
+    border-radius: 12px;
+    
+}
+input
+{
+    background-color: rgb(228, 204, 122);
+    border-color: rgb(84, 36, 129);
+    border-radius: 15px;
+}
+button
+{
+    background-color: rgb(238, 175, 80);
+    color: rgb(120, 35, 199);
+    border-color: rgb(47, 47, 216);
+}
